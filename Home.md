@@ -5,11 +5,12 @@ very much wip?
 ## Using autopilot
 
 Press the `=` (equals) key to engage the autopilot at the current altitude. The HUD will show something like this:
-
-`FUEL`
-`01:23`
-`1000 km
-`A: 3872 40 0`
+```
+FUEL
+01:23
+1000 km
+A: 3872 40 0
+```
 
 This means that the plane will maintain an altitude of around 3872 m. 
 
