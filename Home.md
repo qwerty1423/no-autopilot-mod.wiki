@@ -18,7 +18,7 @@ Use the `[` and `]` keys to set target roll. Nonzero bank angle will result in a
 
 `A: 3872 40 30`
 
-This will result in a banked turn to the right (I think). If you turn left, it probably goes negative. To reset the roll angle, press the `'` (quote) key.
+This will result in a banked turn to the left. If you turn right, it goes negative. To reset the roll angle, press the `'` (quote) key.
 
 If you want to change your altitude by a large amount, you can press/hold the left or right arrow key. Each press of the left or right arrow key will (by default) increase/decrease your altitude by 100 m. Holding the button will rapidly change the target altitude.
 
@@ -39,6 +39,8 @@ Your plane will now fly at ~10000 m in a circle until its fuel runs out.
 The GCAS will warn you 20 seconds before a collision, and pull up 1 second before collision is unavoidable at a 5g pull up by default. It usually pulls up a bit stronger than the setting at the moment, probably because of the badly tuned PID. It will stutter a bit because of this.
 
 Also, I find GCAS makes my manual sea skimming worse, so you should probably disable it using the `\` (backslash) key if necessary.
+
+You can also make it default to off when spawning/respawning in the mod options. if you want to hide the GCAS OFF message, then i guess just set the warning colour to some transparent colour.
 
 ## Adjusting PID
 
