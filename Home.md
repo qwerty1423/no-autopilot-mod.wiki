@@ -40,7 +40,11 @@ The GCAS will warn you 20 seconds before a collision, and pull up 1 second befor
 
 Also, I find GCAS makes my manual sea skimming worse, so you should probably disable it using the `\` (backslash) key if necessary.
 
-You can also make it default to off when spawning/respawning in the mod options. if you want to hide the GCAS OFF message, then i guess just set the warning colour to some transparent colour.
+You can also make it default to off when spawning/respawning in the mod options:
+
+<img width="669" height="109" alt="Image" src="https://github.com/user-attachments/assets/66325d8b-01a9-437a-8b99-f5d87c4aedb1" />
+
+ if you want to hide the GCAS OFF message, then i guess just set the warning colour to some transparent colour.
 
 ## Adjusting PID
 
