@@ -44,7 +44,7 @@ You can also make it default to off when spawning/respawning in the mod options:
 
 <img width="669" height="109" alt="Image" src="https://github.com/user-attachments/assets/66325d8b-01a9-437a-8b99-f5d87c4aedb1" />
 
- if you want to hide the GCAS OFF message, then i guess just set the warning colour to some transparent colour.
+ if you want to hide the GCAS OFF message, there is also a setting for that.
 
 ## Adjusting PID
 
