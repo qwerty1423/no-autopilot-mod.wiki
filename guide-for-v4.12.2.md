@@ -3,8 +3,6 @@ edited it a bit though
 
 # up to date for v4.12.2
 
-**NOAutopilotMod** is a BepInEx plugin for *Nuclear Option* that adds an Autopilot, Auto-GCAS, and Auto-Jammer to the game. It has a GUI for setting values and a HUD overlay for system status.
-
 ## Installation
 
 1. Install BepInEx.
