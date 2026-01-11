@@ -32,7 +32,7 @@ edited it a bit though
 
 ***
 
-# UI
+## UI
 
 Press `F8` to open the control window. The window is draggable and resizable. There are also tooltips if you hover over buttons.
 
@@ -51,7 +51,7 @@ Next to the Speed row, there is a button labeled **AB0** or **AB1**.
 
 ***
 
-# Features Breakdown
+## Features
 
 ### 1. Altitude & Vertical Speed
 The AP uses a PID controller to maintain altitude.
@@ -89,7 +89,7 @@ A text overlay appears on the left side of your HUD (near the fuel gauge).
 
 ***
 
-# Issues & Workarounds
+## Issues
 
 ### Speed Hold Overshoot on Engage
 When engaging Speed Hold while at a throttle setting significantly different from what is needed, the PID controller may "wind up" or reset incorrectly, causing a momentary dip to 0% throttle or a spike to 100% before stabilizing.
