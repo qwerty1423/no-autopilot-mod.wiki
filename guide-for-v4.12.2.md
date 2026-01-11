@@ -7,7 +7,11 @@ edited it a bit though
 
 ## Installation
 
-refer to readme
+1. Install BepInEx.
+2. (Recommended) Install BepInEx Configuration Manager.
+3. Download  `NOAutopilotMod.zip` and extract the dll.
+4. Place the dll into your `BepInEx/plugins/` folder.
+5. Run the game once to generate the config file.
 
 ## Default Controls
 
