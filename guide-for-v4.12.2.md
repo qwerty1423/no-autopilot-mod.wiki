@@ -49,7 +49,7 @@ The menu displays current flight data (Altitude, VS, Roll, Speed, Course) on the
 ### Throttle Limiter (AB0/AB1)
 Next to the Speed row, there is a button labeled **AB0** or **AB1**.
 *   **AB0 (Default):** The throttle is limited to safe ranges. It will not use Afterburner and will not use Airbrakes (0% throttle).
-*   **AB1:** Extreme mode. The AP is allowed to use full Afterburner and 0% throttle (Airbrake range) to catch up to the target speed.
+*   **AB1:** The AP is allowed to use full Afterburner and 0% throttle (Airbrake range) to catch up to the target speed.
 
 ***
 
